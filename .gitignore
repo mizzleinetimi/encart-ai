@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+*.local
+
+# Keep .kiro directory for Kiro IDE specs, hooks, and steering
+# Do NOT add .kiro to gitignore

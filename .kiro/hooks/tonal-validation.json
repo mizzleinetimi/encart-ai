@@ -1,0 +1,12 @@
+{
+  "name": "Tonal Validation",
+  "description": "Validates that generated content maintains appropriate encyclopedia tone",
+  "trigger": {
+    "type": "onFileSave",
+    "pattern": "src/services/llm.ts"
+  },
+  "action": {
+    "type": "sendMessage",
+    "message": "Review the LLM service for tonal consistency. Ensure:\n1. 1998 mode uses neutral, academic language without modern slang\n2. Enhanced mode clearly separates retro and modern content\n3. Kiroween mode maintains eerie undertones without breaking immersion\n4. All modes avoid post-1998 references in retro sections"
+  }
+}

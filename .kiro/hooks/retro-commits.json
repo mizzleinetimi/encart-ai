@@ -1,0 +1,11 @@
+{
+  "name": "Retro Commit Messages",
+  "description": "Suggests retro-style commit messages for encyclopedia updates",
+  "trigger": {
+    "type": "manual"
+  },
+  "action": {
+    "type": "sendMessage",
+    "message": "Generate a retro-style commit message for the current changes. Format:\n\n'Updated Knowledge Module: [Topic] [Version]'\n\nExamples:\n- 'Updated Knowledge Module: Volcanology 3.2'\n- 'Enhanced Multimedia Asset: Article Renderer 2.1'\n- 'Fixed Data Corruption: Cross-Reference Engine 1.4'\n- 'Added Knowledge Base: Kiroween Mode 1.0'\n\nUse technical, CD-ROM era language."
+  }
+}

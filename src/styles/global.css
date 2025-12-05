@@ -1,0 +1,87 @@
+@font-face {
+  font-family: 'MS Sans Serif';
+  src: local('MS Sans Serif'), local('Microsoft Sans Serif'), local('Tahoma');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --win95-bg: #c0c0c0;
+  --win95-dark: #808080;
+  --win95-darker: #404040;
+  --win95-light: #dfdfdf;
+  --win95-white: #ffffff;
+  --win95-blue: #000080;
+  --win95-title-blue: #000080;
+  --win95-title-gradient-start: #000080;
+  --win95-title-gradient-end: #1084d0;
+  --article-bg: #ffffee;
+  --link-color: #0000cc;
+  --visited-link: #551a8b;
+}
+
+body {
+  font-family: 'MS Sans Serif', 'Tahoma', 'Arial', sans-serif;
+  font-size: 11px;
+  background: #008080;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  width: 800px;
+  height: 600px;
+}
+
+/* Windows 95 Beveled Effects */
+.bevel-raised {
+  border: 2px solid;
+  border-color: var(--win95-white) var(--win95-darker) var(--win95-darker) var(--win95-white);
+}
+
+.bevel-sunken {
+  border: 2px solid;
+  border-color: var(--win95-darker) var(--win95-white) var(--win95-white) var(--win95-darker);
+}
+
+.bevel-button {
+  border: 2px solid;
+  border-color: var(--win95-white) var(--win95-dark) var(--win95-dark) var(--win95-white);
+  background: var(--win95-bg);
+}
+
+.bevel-button:active {
+  border-color: var(--win95-dark) var(--win95-white) var(--win95-white) var(--win95-dark);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: repeating-conic-gradient(var(--win95-bg) 0% 25%, var(--win95-white) 0% 50%) 50% / 2px 2px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--win95-bg);
+  border: 2px solid;
+  border-color: var(--win95-white) var(--win95-dark) var(--win95-dark) var(--win95-white);
+}
+
+::-webkit-scrollbar-button {
+  background: var(--win95-bg);
+  border: 2px solid;
+  border-color: var(--win95-white) var(--win95-dark) var(--win95-dark) var(--win95-white);
+  display: block;
+  height: 16px;
+  width: 16px;
+}

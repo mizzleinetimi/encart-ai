@@ -1,0 +1,12 @@
+{
+  "name": "Cross-Reference Consistency",
+  "description": "Ensures cross-references are valid and clickable",
+  "trigger": {
+    "type": "onFileSave",
+    "pattern": "src/components/ArticlePanel.tsx"
+  },
+  "action": {
+    "type": "sendMessage",
+    "message": "Verify cross-reference functionality:\n1. All 'See also' links must be clickable\n2. Clicking a reference must generate a new article\n3. References must be added to history and A-Z index\n4. Kiroween mode references can include [ENTRY NOT FOUND] but must handle gracefully"
+  }
+}

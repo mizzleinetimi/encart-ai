@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "encart-ai-tools": {
+      "command": "node",
+      "args": ["./src/mcp/server.js"],
+      "env": {},
+      "disabled": true,
+      "autoApprove": ["generate_search_index", "build_topic_graph", "export_article"]
+    }
+  }
+}

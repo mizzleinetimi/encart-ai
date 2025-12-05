@@ -1,0 +1,12 @@
+{
+  "name": "UI Component Consistency",
+  "description": "Validates UI components match Windows 95/98 aesthetic",
+  "trigger": {
+    "type": "onFileSave",
+    "pattern": "src/styles/*.css"
+  },
+  "action": {
+    "type": "sendMessage",
+    "message": "Review CSS changes for Windows 95/98 consistency:\n1. Colors must use exact palette (#C0C0C0, #808080, #000080, etc.)\n2. Borders must use beveled 3D style (white/dark pattern)\n3. Fonts must be MS Sans Serif/Tahoma for UI, Times New Roman for articles\n4. No modern CSS effects (shadows, gradients except title bar)\n5. Fixed pixel dimensions, no responsive units"
+  }
+}
